@@ -1,0 +1,252 @@
+tr:has(.wc-hidden-field) {
+    display: none;
+}
+
+/* Estilos para mensajes de envío gratuito */
+.correoargentino-free-shipping-info,
+.correoargentino-free-shipping-success {
+    margin: 15px 0;
+    padding: 12px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.correoargentino-free-shipping-info {
+    background-color: #e7f3ff;
+    border: 1px solid #b3d9ff;
+    color: #0066cc;
+}
+
+.correoargentino-free-shipping-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.correoargentino-free-shipping-info .dashicons,
+.correoargentino-free-shipping-success .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+.correoargentino-free-shipping-info.checkout,
+.correoargentino-free-shipping-success.checkout {
+    margin: 20px 0;
+    font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .correoargentino-free-shipping-info,
+    .correoargentino-free-shipping-success {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+    
+    .correoargentino-free-shipping-info .dashicons,
+    .correoargentino-free-shipping-success .dashicons {
+        font-size: 16px;
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* Estilos para información de envío gratuito en admin */
+.correoargentino-admin-info {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.correoargentino-admin-info h4 {
+    margin: 0 0 10px 0;
+    color: #495057;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.correoargentino-admin-info p {
+    margin: 5px 0;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.correoargentino-admin-info strong {
+    color: #495057;
+}
+
+/* Estilos específicos para WooCommerce Blocks */
+.correoargentino-free-shipping-info.blocks-cart,
+.correoargentino-free-shipping-success.blocks-cart,
+.correoargentino-free-shipping-info.blocks-checkout,
+.correoargentino-free-shipping-success.blocks-checkout {
+    margin: 15px 0;
+    padding: 12px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+}
+
+.correoargentino-free-shipping-info.blocks-cart,
+.correoargentino-free-shipping-info.blocks-checkout {
+    background-color: #e7f3ff;
+    border: 1px solid #b3d9ff;
+    color: #0066cc;
+}
+
+.correoargentino-free-shipping-success.blocks-cart,
+.correoargentino-free-shipping-success.blocks-checkout {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+/* Estilos para mini carrito */
+.correoargentino-free-shipping-info.mini-cart,
+.correoargentino-free-shipping-success.mini-cart {
+    margin: 10px 0;
+    padding: 8px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+/* Estilos para resumen del carrito */
+.correoargentino-free-shipping-info.cart-summary,
+.correoargentino-free-shipping-success.cart-summary {
+    margin: 10px 0;
+    padding: 10px 12px;
+    font-size: 13px;
+}
+
+/* Estilos para resumen del checkout */
+.correoargentino-free-shipping-info.checkout-summary,
+.correoargentino-free-shipping-success.checkout-summary {
+    margin: 15px 0;
+    padding: 12px 15px;
+    font-size: 14px;
+}
+
+/* Estilos para formulario de checkout */
+.correoargentino-free-shipping-info.checkout-form,
+.correoargentino-free-shipping-success.checkout-form {
+    margin: 20px 0;
+    padding: 15px 18px;
+    font-size: 15px;
+}
+
+/* ================================================================
+   Selector de sucursal – WooCommerce Blocks Checkout
+   ================================================================ */
+
+#ca-blocks-branch-container {
+    margin-top: 16px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+#ca-blocks-branch-container p:first-child {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e1e1e;
+    margin: 0 0 12px;
+}
+
+.ca-blocks-select {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px 14px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    font-size: 14px;
+    background: #fff;
+    color: #1e1e1e;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    -webkit-appearance: auto;
+    appearance: auto;
+}
+
+.ca-blocks-select:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 1px #007cba;
+}
+
+.ca-blocks-select:disabled {
+    background: #f6f7f7;
+    color: #a7aaad;
+    border-color: #dcdcde;
+    cursor: not-allowed;
+}
+
+/* Spinner for loading state */
+.ca-blocks-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(0, 124, 186, 0.2);
+    border-radius: 50%;
+    border-top-color: #007cba;
+    animation: ca-spin 1s ease-in-out infinite;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+@keyframes ca-spin {
+    to { transform: rotate(360deg); }
+}
+
+.ca-branch-summary-card {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 16px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.ca-branch-summary-card h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e1e1e;
+    display: flex;
+    align-items: center;
+}
+
+.ca-branch-summary-card h4 .dashicons {
+    margin-right: 8px;
+    color: #007cba;
+}
+
+.ca-branch-summary-card p {
+    margin: 4px 0;
+    font-size: 13px;
+    color: #50575e;
+    line-height: 1.5;
+}
+
+.ca-branch-summary-card strong {
+    color: #1e1e1e;
+}
+
+/* Ocultar elementos forzados por classic checkout */
+.ca-hidden-shipping-address {
+    display: none !important;
+}

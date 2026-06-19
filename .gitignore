@@ -1,0 +1,66 @@
+# Composer
+/vendor/
+composer.lock
+composer.phar
+
+# Node
+/node_modules/
+package-lock.json
+npm-debug.log
+yarn-error.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# System
+.env
+.env.local
+.env.*.local
+
+# Testing
+/coverage/
+*.coverage
+
+# Build
+/dist/
+/build/
+
+# WordPress/WooCommerce (si aplica en local)
+wp-content/debug.log
+wp-config-sample.php
+
+# Project specific
+.claude/
+*.diag.log
+claude-code*.log
+environment-manager*
+mcp-config*
+codesign*
+ruby-build*
+node-compile-cache/
+hsperfdata_root/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+.cache/
+
+# OS
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+
+# EditorConfig
+!.editorconfig
